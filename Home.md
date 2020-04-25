@@ -16,3 +16,7 @@ For example, try this:
 ```
 
 We're able to freely issue queries like this to display data in this app. Try typing things and if it autocompletes, it exists.
+More resources:
+https://anilist.github.io/ApiV2-GraphQL-Docs/
+https://anilist.gitbook.io/anilist-apiv2-docs/
+https://github.com/AniList/ApiV2-GraphQL-Docs
