@@ -1,3 +1,6 @@
+Download git
+`https://git-scm.com/download/win`
+
 Install npm
 `https://nodejs.org/en/download/`
 
